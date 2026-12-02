@@ -48,7 +48,8 @@ semester-1/
     module3.html  (Design Fundamentals)
     module4.html  (Prototyping and Design Tools)
     module5.html  (Usability Testing and Iteration)
-    ModelQuestions.html
+    ModelQuestions.html  (Index: modules and chapters, Nov 2025 paper map)
+    ModelQuestions-Module1.html ... ModelQuestions-Module5.html  (model questions with answers, diagrams and sample screens, per module)
     PreviousQuestions.html
   interpersonal-and-essential-skills-1/
     index.html  (Subject navigation)
