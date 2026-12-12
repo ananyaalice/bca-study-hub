@@ -66,7 +66,7 @@ semester-1/
     module3.html  (Quantitative and Mathematical Reasoning)
     module4.html  (Data Interpretation and Analytical Puzzles)
     module5.html  (Advanced Problem-Solving Techniques)
-    ModelQuestions.html
+    ModelQuestions.html  (all model questions of the subject on one page: 5 modules, 19 chapters, 120 solved questions from the 5 model papers, diagrams, paper finder)
     PreviousQuestions.html
   fundamentals-of-programming-certification/
     index.html  (Subject navigation)
